@@ -1,0 +1,12 @@
+mylist=[10, 20, 30, 40]
+mylist.append(50)
+mylist.insert(2, 25)
+mylist.remove(20)
+mylist.extend([60, 70])
+mylist.pop(3)
+mylist.sort()
+mylist.reverse()
+print(max(mylist))
+print(min(mylist))
+print(len(mylist))
+print(mylist)
